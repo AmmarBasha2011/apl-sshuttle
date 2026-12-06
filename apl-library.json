@@ -1,0 +1,20 @@
+{
+  "name": "sshuttle",
+  "package": "sshuttle",
+  "version": "1.0.0",
+  "title": "مكتبة sshuttle — مكتبة sshuttle للغة APL للغة APL",
+  "description": "مكتبة sshuttle للغة APL. كلمات عربية للغة APL تلف حزمة sshuttle.",
+  "entry": "sshuttle_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sshuttle"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sshuttle"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sshuttle"
+}
